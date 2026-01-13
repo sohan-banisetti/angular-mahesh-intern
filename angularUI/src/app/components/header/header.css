@@ -1,0 +1,37 @@
+.nav {
+  display: flex;
+  padding: 1rem;
+  justify-content: space-between;
+  box-shadow: rgba(27, 31, 35, 0.04) 0px 1px 0px, rgba(255, 255, 255, 0.25) 0px 1px 0px inset;
+}
+.nav .logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.nav .logo img {
+  height: 30px;
+  width: 30px;
+  border-radius: 8px;
+}
+.nav .logo span {
+  font-size: 18px;
+  font-weight: 600;
+}
+.nav .navbuttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav .navbuttons .loginbtn {
+  border: 1px solid rgb(19, 91, 236);
+  padding: 5px 10px;
+  background-color: rgb(19, 91, 236);
+  text-decoration: none;
+  color: #fff;
+  border-radius: 8px;
+}
+.nav .navbuttons .atags {
+  color: #000;
+  text-decoration: none;
+}/*# sourceMappingURL=header.css.map */

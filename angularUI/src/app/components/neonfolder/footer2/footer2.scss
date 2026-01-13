@@ -1,0 +1,65 @@
+.footer {
+  padding: 20px;
+}
+.footer .footers {
+  width: 100%;
+  padding: 0 0 10px 0;
+  display: flex;
+  width: 85%;
+  justify-content: space-between;
+}
+.footer .footers .footer1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer .footers .footer1 .footerLogo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.svgs {
+  display: flex;
+  gap: 5px;
+}
+.footer .footers .footer1 .footerLogo img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+}
+.footer .footers .footer1 .logoText {
+  color: #666666;
+  font-size: 12px;
+}
+.footer .footers .footer2 {
+  color: #666666;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer .footers .footerheading {
+  color: var(--text-color);
+  font-weight: 600;
+}
+.footer .footer2 .footerSub {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0 0 0;
+  align-items: center;
+}
+.footer .footer2 .footerSub div {
+  color: #666666;
+  font-size: 12px;
+}
+.footer .footer2 .footerSub div span {
+  color: #666666;
+  font-size: 12px;
+}
+
+@media (max-width : 576px) {
+  .footer .footers {
+    width: 100%;
+  }
+}

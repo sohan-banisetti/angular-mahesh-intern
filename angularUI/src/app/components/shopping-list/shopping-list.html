@@ -1,0 +1,7 @@
+<app-product-list (product)="catchProduct($event)"></app-product-list>
+
+<li *ngFor="let val of value">
+  {{ val }}
+  <button (click)="meassage(val)">delete</button>
+</li>
+

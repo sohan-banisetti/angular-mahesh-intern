@@ -1,0 +1,28 @@
+:root {
+  --bg-color: #fff;
+  --bg-colortwo: #e5e2e2;
+  --text-color: #000;
+  --neon-primary: #46ec13;
+  --nav-color : #fff;
+  --neon-border-top: linear-gradient(
+    91deg,
+    rgba(61, 232, 58, 1) 0%,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(222, 109, 237, 1) 100%
+  );
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #161e14;
+    --text-color: #fff;
+    --bg-colortwo: #161e14;
+    --nav-color: #0e150a;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}

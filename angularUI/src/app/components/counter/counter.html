@@ -1,0 +1,7 @@
+<div>
+  <h2>current page : {{pages}}</h2>
+  <input [(ngModel)] = "pages" type="number" name="number" id="ip">
+
+  <button (click)="prev()" [disabled]="pages === 0"><</button>
+  <button (click)="next()">></button>
+</div>
